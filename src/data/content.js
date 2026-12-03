@@ -25,7 +25,7 @@ export const profile = {
   linkedinLabel: 'linkedin.com/in/minzaw',
   github: 'https://www.github.com/mkzaw25101999',
   githubLabel: 'github.com/mkzaw25101999',
-  status: 'Open to full-stack & QA roles',
+  status: 'Open to software developer & full-stack roles',
   roles: ['Full-Stack Developer', 'React & Node.js Engineer', 'QA Tester', 'AI Integration Builder'],
   intro:
     "Software Engineering student at [[Tampere University of Applied Sciences]]. I build [[full-stack web apps with AI integration]] and test them properly before they reach users. I've shipped production software for clients in Greece and Finland.",
@@ -253,5 +253,5 @@ export const cv = {
 
 export const contact = {
   title: "Let's work together",
-  text: "I'm looking for full-stack and QA roles in Finland or remote. If you're hiring or have a project in mind, send me a message.",
+  text: "I'm looking for software developer and full-stack roles in Finland or remote. If you're hiring or have a project in mind, send me a message.",
 }

@@ -13,8 +13,9 @@ export default function Hero({ onOpenCv }) {
       <div className="order-2 md:order-1">
         <Reveal>
           <p className="inline-flex items-center gap-2 rounded-full border border-line px-3 py-1 font-mono text-xs text-muted">
-            <span aria-hidden="true" className="size-1.5 rounded-full bg-emerald-500" />
-            {profile.status}
+            <span aria-hidden="true" className="size-1.5 shrink-0 rounded-full bg-emerald-500" />
+            {/* Non-breaking hyphens so "full-stack" never splits across lines on small phones */}
+            <span className="text-balance">{profile.status.replace(/-/g, '‑')}</span>
           </p>
         </Reveal>
 
