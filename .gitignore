@@ -1,1 +1,4 @@
 *.pdf
+!public/resume/*.pdf
+node_modules/
+dist/
