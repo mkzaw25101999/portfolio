@@ -20,7 +20,7 @@ export default function Hero({ onOpenCv }) {
 
         <Reveal delay={100}>
           <h1 className="mt-6 text-4xl font-semibold tracking-tight sm:text-5xl md:text-6xl">
-            Hi, I'm <span className="text-accent">{profile.name}</span>
+            Hi, I'm {profile.name}
           </h1>
         </Reveal>
 
@@ -59,7 +59,7 @@ export default function Hero({ onOpenCv }) {
               onClick={onOpenCv}
               className="inline-flex items-center gap-2 rounded-md border border-line px-5 py-2.5 text-sm font-semibold transition-colors hover:border-accent hover:text-accent"
             >
-              <FileText className="size-4" aria-hidden="true" /> View CV
+              <FileText className="size-4" aria-hidden="true" /> View résumé
             </button>
           </div>
         </Reveal>
@@ -76,7 +76,7 @@ export default function Hero({ onOpenCv }) {
 
       <Reveal className="order-1 md:order-2">
         <div className="relative mx-auto w-44 sm:w-56 md:w-full md:max-w-xs">
-          <div aria-hidden="true" className="absolute inset-0 translate-x-3 translate-y-3 rounded-2xl border border-accent" />
+          <div aria-hidden="true" className="absolute inset-0 translate-x-3 translate-y-3 rounded-2xl border border-muted/40" />
           <img
             src={`${import.meta.env.BASE_URL}images/profile.jpg`}
             alt={`Portrait of ${profile.name}`}

@@ -44,7 +44,7 @@ export default function About() {
           <li key={stat.label}>
             <Reveal delay={i * 80} className="h-full">
               <div className="h-full rounded-xl border border-line bg-surface p-6">
-                <p className="font-mono text-4xl font-semibold text-accent">
+                <p className="font-mono text-4xl font-semibold text-fg">
                   <Counter to={stat.value} suffix={stat.suffix} run={inView} />
                 </p>
                 <p className="mt-2 text-sm leading-snug text-muted">{stat.label}</p>

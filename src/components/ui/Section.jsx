@@ -8,7 +8,11 @@ export default function Section({ id, eyebrow, title, sub, center = false, child
         <Reveal>
           <p className="font-mono text-xs uppercase tracking-[0.2em] text-accent">{eyebrow}</p>
           <h2 className="mt-3 text-3xl font-semibold tracking-tight md:text-4xl">{title}</h2>
-          {sub && <p className={`mt-4 max-w-2xl leading-relaxed text-muted ${center ? 'mx-auto' : ''}`}>{sub}</p>}
+          {[sub].flat().filter(Boolean).map((paragraph) => (
+            <p key={paragraph} className={`mt-4 max-w-2xl leading-relaxed text-muted ${center ? 'mx-auto' : ''}`}>
+              {paragraph}
+            </p>
+          ))}
         </Reveal>
         <div className="mt-12">{children}</div>
       </div>

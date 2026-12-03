@@ -13,7 +13,7 @@ export default function Skills() {
             <Reveal delay={(i % 3) * 80} className="h-full">
               <TiltCard>
                 <h3 className="flex items-center gap-3 font-semibold">
-                  <Icon className="size-5 text-accent" aria-hidden="true" />
+                  <Icon className="size-5 text-muted" aria-hidden="true" />
                   {name}
                 </h3>
                 <Tags items={items} className="mt-4" />

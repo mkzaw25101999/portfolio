@@ -13,7 +13,7 @@ export default function Projects() {
             <Reveal delay={i * 80} className="h-full">
               <TiltCard className={featured ? 'md:p-8' : ''}>
                 <div className="flex items-start justify-between gap-4">
-                  <span className="grid size-10 place-items-center rounded-lg bg-accent/10 text-accent">
+                  <span className="grid size-10 place-items-center rounded-lg bg-fg/5 text-fg">
                     <Icon className="size-5" aria-hidden="true" />
                   </span>
                   {featured && (

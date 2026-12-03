@@ -31,7 +31,11 @@ export const profile = {
     "Software Engineering student at [[Tampere University of Applied Sciences]]. I build [[full-stack web apps with AI integration]] and test them properly before they reach users. I've shipped production software for clients in Greece and Finland.",
 }
 
-export const resumeFile = 'resume/MinZaw_Resume_Form.pdf'
+// PDFs in public/resume/. `saveAs` is the file name visitors get when downloading.
+export const documents = [
+  { label: 'Résumé', file: 'resume/MinZaw_Resume_Form.pdf', saveAs: 'Min_Khant_Zaw_Resume.pdf' },
+  { label: 'CV', file: 'resume/MinZaw_CV_Form.pdf', saveAs: 'Min_Khant_Zaw_CV.pdf' },
+]
 
 export const navLinks = [
   { id: 'about', label: 'About' },
@@ -44,7 +48,11 @@ export const navLinks = [
 
 export const about = {
   title: 'About me',
-  text: 'I started out in civil engineering in Yangon and moved into software. I like owning a product end to end: I talk to the client, design the API, build the UI, and write the test cases that check it all works.',
+  // Each string is one paragraph
+  text: [
+    "I'm a full-stack developer and QA tester from Myanmar, now based in Finland. I first studied civil engineering in Yangon, and I'm finishing my Bachelor of Software Engineering at TAMK in December 2026.",
+    "Over three internships I've built an AI-powered platform with React, Node.js and MongoDB that publishes articles to 10+ client WordPress sites, run 30+ test cases on iOS and Android releases at Superhood Oy, and built a Unity mini-game for an EdTech platform at Outloud Oy. I like working directly with clients and taking a project from first idea to delivery. Right now I'm building my skills in AI engineering.",
+  ],
   stats: [
     { value: 10, suffix: '+', label: 'WordPress sites published to from one AI platform' },
     { value: 30, suffix: '+', label: 'test cases run per mobile release' },

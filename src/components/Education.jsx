@@ -17,7 +17,7 @@ function LanguageBars() {
           </div>
           <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-line">
             <div
-              className="h-full rounded-full bg-accent transition-[width] duration-1000 ease-out motion-reduce:transition-none"
+              className="h-full rounded-full bg-fg/70 transition-[width] duration-1000 ease-out motion-reduce:transition-none"
               style={{ width: inView ? `${percent}%` : '0%' }}
             />
           </div>
@@ -35,7 +35,7 @@ export default function Education() {
           <li key={degree}>
             <Reveal delay={i * 80} className="h-full">
               <TiltCard>
-                <Icon className="size-6 text-accent" aria-hidden="true" />
+                <Icon className="size-6 text-muted" aria-hidden="true" />
                 <p className="mt-5 font-mono text-xs uppercase tracking-wider text-muted">{when}</p>
                 <h3 className="mt-2 text-lg font-semibold tracking-tight">{degree}</h3>
                 <p className="mt-2 text-muted">{school}</p>
@@ -46,7 +46,7 @@ export default function Education() {
         <li>
           <Reveal delay={160} className="h-full">
             <TiltCard>
-              <Languages className="size-6 text-accent" aria-hidden="true" />
+              <Languages className="size-6 text-muted" aria-hidden="true" />
               <p className="mt-5 font-mono text-xs uppercase tracking-wider text-muted">Languages</p>
               <LanguageBars />
             </TiltCard>
