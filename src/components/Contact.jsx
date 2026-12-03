@@ -30,7 +30,7 @@ export default function Contact({ onOpenCv, onCopyEmail }) {
             onClick={onOpenCv}
             className="inline-flex items-center gap-2 rounded-md border border-line px-5 py-2.5 text-sm font-semibold transition-colors hover:border-accent hover:text-accent"
           >
-            <FileText className="size-4" aria-hidden="true" /> View résumé
+            <FileText className="size-4" aria-hidden="true" /> View résumé &amp; CV
           </button>
         </div>
 

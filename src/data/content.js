@@ -184,6 +184,73 @@ export const education = {
   ],
 }
 
+// Content of the CV (MinZaw_CV_Form.pdf), shown in the popup's "CV" tab
+export const cv = {
+  title: 'Software Developer | Full-Stack, AI Integration & EdTech',
+  summary:
+    "Software developer from Myanmar, based in Finland and fluent in Burmese and English. Focused on EdTech and AI-powered tools, with hands-on experience in full-stack development and QA. Developed an educational Unity game for Outloud Oy, a learning and rehabilitation app company, and managed the company's WordPress website. Led a React and Node.js platform that auto-publishes LLM-generated content to 14 WordPress sites. Experienced in testing AI features across languages and working in Agile teams from requirements to deployment.",
+  education: [
+    {
+      school: 'Tampere University of Applied Sciences (TAMK)',
+      when: '2023 – 2026',
+      degree: 'Bachelor of Software Engineering',
+      notes: ['Thesis: AI-assisted multi-site publishing platform', 'Relevant courses: Modern AI Systems, Mobile Application Development'],
+    },
+    { school: 'City University Yangon', when: '2018 – 2022', degree: 'Higher National Diploma in Civil Engineering', notes: [] },
+  ],
+  jobs: [
+    {
+      role: 'Full-Stack Developer',
+      company: 'The Factory Music Group',
+      where: 'Greece (Remote)',
+      when: 'Feb 2026 – Present',
+      bullets: [
+        'Led a React and Node.js app that auto-publishes AI-generated articles to 14 client WordPress sites',
+        'Integrated the DeepSeek LLM API with 6 writing styles and multiple article types per site',
+        'Secured the app with AES-256-GCM encryption, JWT authentication and role-based access',
+        'Deployed on Hostinger Cloud and worked directly with the client from requirements to launch',
+      ],
+    },
+    {
+      role: 'QA Tester (Mobile & Web)',
+      company: 'Superhood Oy',
+      where: 'Finland (Remote)',
+      when: 'Jul 2026 – Oct 2026',
+      bullets: [
+        'Ran 30+ test cases on iOS and Android builds before each production release',
+        'Tested an AI feature across 21 cases and 5 languages, including offline and edge cases',
+        'Approved the referral system for production launch with all 9/9 test cases passing',
+        'Reported critical bugs with structured reports and re-tested fixes before release',
+      ],
+    },
+    {
+      role: 'Game Developer Intern',
+      company: 'Outloud Oy',
+      where: 'Tampere (EdTech)',
+      when: 'May 2025 · University Internship',
+      bullets: [
+        'Built an educational Unity mini-game for Wanderwild, supporting learners with speech, language and learning needs',
+        "Managed and updated the company's bilingual WordPress website (outloud.fi)",
+        'Delivered 15+ user stories on time in an Agile/Scrum team',
+      ],
+    },
+  ],
+  skills: [
+    'JavaScript, Python, Java',
+    'React, Node.js, Express, TypeScript',
+    'REST APIs, HTML, CSS',
+    'Flutter, Unity',
+    'MongoDB, PostgreSQL',
+    'WordPress (REST API)',
+    'Hostinger, Linux, Git',
+    'Agile/Scrum',
+    'LLM APIs (DeepSeek)',
+    'Prompt Engineering',
+    'Test Case Design, QA',
+    'TestFlight, pytest',
+  ],
+}
+
 export const contact = {
   title: "Let's work together",
   text: "I'm looking for full-stack and QA roles in Finland or remote. If you're hiring or have a project in mind, send me a message.",
