@@ -37,7 +37,7 @@ export default function TiltCard({ children, className = '' }) {
         className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
         style={{
           background:
-            'radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), color-mix(in srgb, var(--accent) 9%, transparent), transparent 60%)',
+            'radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), color-mix(in srgb, var(--fg) 6%, transparent), transparent 60%)',
         }}
       />
       <div className="relative">{children}</div>
